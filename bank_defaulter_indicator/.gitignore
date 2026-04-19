@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+
+# Build/test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data/model artifacts
+models/*.pkl
+models/*.joblib
+data/processed/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Additions for completeness
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.sav
+*.log
+logs/
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.h5
+*.db
+*.sqlite3
+*.env
+ENV/
+.env
+.settings/
+.DS_Store
+Thumbs.db
+.streamlit/
+*.bak
+*.swp
+*.tmp
+/test_outputs/
+secrets.*

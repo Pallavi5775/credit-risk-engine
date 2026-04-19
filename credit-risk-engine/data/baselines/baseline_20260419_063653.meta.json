@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-04-19T06:36:53",
+  "baseline_source": "C:\\Users\\LENOVO\\Documents\\credit_risk_modelling\\credit-risk-engine\\data\\sample_data_v2.csv",
+  "snapshot_csv": "C:\\Users\\LENOVO\\Documents\\credit_risk_modelling\\credit-risk-engine\\data\\baselines\\baseline_20260419_063653.csv",
+  "snapshot_meta": "C:\\Users\\LENOVO\\Documents\\credit_risk_modelling\\credit-risk-engine\\data\\baselines\\baseline_20260419_063653.meta.json",
+  "recent_data": "C:\\Users\\LENOVO\\Documents\\credit_risk_modelling\\credit-risk-engine\\temp.csv",
+  "rolling_window_rows": 5000
+}

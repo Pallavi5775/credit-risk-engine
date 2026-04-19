@@ -1,0 +1,83 @@
+{
+  "is_drift": true,
+  "drifted_features": [
+    "DTI",
+    "score",
+    "high_dti_low_score",
+    "large_loan_vs_income"
+  ],
+  "feature_metrics": {
+    "income": {
+      "ks_stat": 0.05099078341013825,
+      "ks_p_value": 0.5531448529559032,
+      "psi": 0.03631276925212103,
+      "is_drift": false
+    },
+    "DTI": {
+      "ks_stat": 0.1592,
+      "ks_p_value": 9.865373411004457e-06,
+      "psi": 0.15037758164961185,
+      "is_drift": true
+    },
+    "score": {
+      "ks_stat": 0.1456247083280302,
+      "ks_p_value": 9.530001219205497e-05,
+      "psi": 0.10905026117738159,
+      "is_drift": true
+    },
+    "high_dti_low_score": {
+      "ks_stat": 0.1172,
+      "ks_p_value": 0.002654298585563609,
+      "psi": 0.0,
+      "is_drift": true
+    },
+    "large_loan_vs_income": {
+      "ks_stat": 0.0882,
+      "ks_p_value": 0.04655382718854938,
+      "psi": 0.0,
+      "is_drift": true
+    },
+    "dti_above_95pct": {
+      "ks_stat": 0.002,
+      "ks_p_value": 1.0,
+      "psi": 0.0,
+      "is_drift": false
+    },
+    "income_above_95pct": {
+      "ks_stat": 0.003,
+      "ks_p_value": 1.0,
+      "psi": 0.0,
+      "is_drift": false
+    },
+    "score_below_5pct": {
+      "ks_stat": 0.0024,
+      "ks_p_value": 1.0,
+      "psi": 0.0,
+      "is_drift": false
+    },
+    "loan_to_income_above_95pct": {
+      "ks_stat": 0.003,
+      "ks_p_value": 1.0,
+      "psi": 0.0,
+      "is_drift": false
+    }
+  },
+  "thresholds": {
+    "psi": 0.2,
+    "ks_p_value": 0.05
+  },
+  "reference_rows": 5000,
+  "recent_rows": 250,
+  "features_checked": [
+    "income",
+    "DTI",
+    "score",
+    "high_dti_low_score",
+    "large_loan_vs_income",
+    "dti_above_95pct",
+    "income_above_95pct",
+    "score_below_5pct",
+    "loan_to_income_above_95pct"
+  ],
+  "checked_at": "2026-04-19T06:38:55"
+}

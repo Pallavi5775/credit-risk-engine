@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-04-19T06:37:06",
+  "evaluation_path": "C:\\Users\\LENOVO\\Documents\\credit_risk_modelling\\credit-risk-engine\\temp.csv",
+  "champion": {
+    "ok": true,
+    "metrics": {
+      "roc_auc": 0.5839194373401535,
+      "pr_auc": 0.28481165515588813,
+      "brier": 0.17387264824747983
+    },
+    "rows": 250
+  },
+  "challenger": {
+    "ok": true,
+    "metrics": {
+      "roc_auc": 0.4848678601875533,
+      "pr_auc": 0.17020412054982195,
+      "brier": 0.1751951138434513
+    },
+    "rows": 250
+  },
+  "decision": "champion_wins",
+  "recommended_winner": "champion",
+  "promotion_confirmed": true,
+  "tie_epsilon": 1e-06,
+  "brier_delta": 0.0013224655959714615,
+  "promoted": "champion",
+  "promotion_confirmed_at": "2026-04-19T06:37:36"
+}
